@@ -1,7 +1,80 @@
-## Hi there! I'm Agustin 👋
+# Hi there, I'm Agustín Torres 👋
 
-A passionate software developer working primarily with JavaScript and Python. I love creating dynamic and efficient applications that enhance user experiences. Welcome to my GitHub profile!
+### Software Developer & Computer Engineering Student
 
-## Skills & Technologies
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/torres-facundo-agustin)
+[![Portfolio](https://img.shields.io/badge/Portfolio_Repo-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AgusT613/personal-portfolio)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:torresagustin613@gmail.com)
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,react,tailwind,nextjs,py,fastapi,sqlite,postgres,docker,c,cs,bash,arduino,go&perline=10)](https://skillicons.dev)
+---
+
+### 👤 About Me
+
+I am a software developer based in Buenos Aires, Argentina, currently pursuing a degree in **Computer Engineering** at the **University of Buenos Aires (UBA)** with an educational background as an **Electromechanical Technician**.
+
+I specialize in building full-stack web applications, reliable backend APIs, desktop utilities, and hardware-software integrations (IoT). I enjoy turning complex real-world requirements into clean, maintainable, and user-friendly digital products.
+
+- 🎓 **Education:** Computer Engineering @ Universidad de Buenos Aires (UBA)
+- 📍 **Location:** Buenos Aires, Argentina *(Available for remote & hybrid roles)*
+- 💬 **Languages:** Spanish (Native), English (Professional Working Proficiency)
+- ⚡ **Core Interests:** Full-Stack Development, Cloud Systems, IoT/Embedded Devices & AI Integration
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **ITBANK Homebanking** | Full-stack homebanking platform featuring secure user authentication, multi-account overview, transaction processing, and responsive dashboards. | Next.js, FastAPI, PostgreSQL, Tailwind CSS | [Live Demo](https://itba-full-stack-proyecto.vercel.app/) · [Frontend](https://github.com/AgusT613/itba_full_stack_front/tree/develop) · [Backend](https://github.com/AgusT613/itba_full_stack_back/tree/develop) |
+| **Don Bosco Labs** | Clinical laboratory management platform designed to streamline diagnostic test requests and user navigation. Built collaboratively within an agile Scrum workflow. | React, Tailwind CSS, REST APIs | [Live Demo](https://kaleidoscopic-dieffenbachia-5d550d.netlify.app/) · [Frontend](https://github.com/AgusT613/don_bosco_labs_front) · [Backend](https://github.com/AgusT613/don_bosco_labs_back) |
+| **Red Mascotera** | Community-driven adoption and pet welfare platform. Led frontend development and sprint coordination across teams. | Next.js, TypeScript, Tailwind CSS, Docker | [Repository](https://github.com/redmascotera/redmascotera-front) |
+| **Flywheel Dynamometer** | Real-time desktop telemetry system measuring and graphing electric/combustion motor torque and power curves via ESP32 sensor hardware. | Python, PyQt, MicroPython, ESP32 | [Repository](https://github.com/AgusT613/desktop-pyqt-esp32-banco-potencia) |
+| **ECommy** | Responsive e-commerce web application featuring real-time product search, category filtering, multi-language support, and shopping cart flows. | React, CSS Modules, REST APIs | [Live Demo](https://eccomy-ecommerce-react.netlify.app/) · [Repository](https://github.com/AgusT613/ecommerce-react) |
+
+---
+
+### 💻 Skills & Technologies
+
+#### Frontend
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)](https://svelte.dev/)
+
+#### Backend & Databases
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+
+#### Hardware, Systems & Languages
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
+[![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)](https://www.espressif.com/)
+[![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)](https://www.arduino.cc/)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+
+#### Tools & DevOps
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
+[![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://cloud.google.com/)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://www.netlify.com/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
+
+---
+
+### 📬 Get in Touch
+
+Whether you'd like to discuss an opportunity, collaborate on a project, or just say hi, feel free to reach out!
+
+- 💼 **LinkedIn:** [linkedin.com/in/torres-facundo-agustin](https://www.linkedin.com/in/torres-facundo-agustin)
+- 📧 **Email:** [torresagustin613@gmail.com](mailto:torresagustin613@gmail.com)
+- 🐙 **GitHub:** [@AgusT613](https://github.com/AgusT613)
